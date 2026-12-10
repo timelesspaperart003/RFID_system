@@ -37,3 +37,7 @@ RFID 客戶端會到這個 repo 的 `update/` 資料夾抓更新檔。要發新�
   <Desc>1、更新說明</Desc>
 </UpdateInfo>
 ```
+
+## 資料庫備份與還原
+
+見 [docs/資料庫備份與還原.md](docs/資料庫備份與還原.md)：Coolify MySQL 備份設定、還原、本地資料匯入雲端的步驟與常見錯誤。
